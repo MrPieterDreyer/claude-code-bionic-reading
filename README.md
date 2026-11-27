@@ -1,9 +1,23 @@
-# Bionic Reading for Claude Code
+<p align="center">
+  <img src="assets/hero.png" width="100%" alt="Rows of glowing neon bars in blue and pink, the first half of each bar brighter, like words in bionic reading">
+</p>
 
-A Claude Code mod that draws Claude's replies in bionic reading style: the first half of
-each word is bold, so your eye can glide along the line.
+<h1 align="center">Bionic Reading for Claude Code</h1>
 
-**rea**ding **th**is **sent**ence
+<p align="center">
+  A Claude Code mod that draws Claude's replies in bionic reading style: the first half of
+  each word is bold, so your eye can glide along the line.
+</p>
+
+<p align="center">
+  <img src="assets/demo-animated.svg" width="100%" alt="A terminal window where a blue scan line sweeps across a paragraph and each word turns bionic as it passes">
+</p>
+
+## Before and after
+
+<p align="center">
+  <img src="assets/demo-before-after.svg" width="100%" alt="The same three lines of a Claude reply shown plain, then with the first half of each word in bold">
+</p>
 
 Only the drawing changes. The saved conversation, `/copy` and what Claude remembers of its
 own replies keep the plain text. Code blocks, inline code, file paths, web addresses,

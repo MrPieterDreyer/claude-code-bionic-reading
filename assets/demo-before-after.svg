@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Bionic Reading for Claude Code: Before and After comparison">
+  <title>Bionic Reading for Claude Code — Before and After</title>
+  <defs>
+    <style><![CDATA[
+      .mono {
+        font-family: 'Cascadia Mono', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace;
+        font-size: 25px;
+        text-rendering: geometricPrecision;
+      }
+      .plain-text {
+        fill: #C9D1E0;
+        font-weight: 300;
+      }
+      .bionic-text {
+        fill: #8E9AB5;
+        font-weight: 300;
+      }
+      .b {
+        fill: #FFFFFF;
+        font-weight: 700;
+      }
+      .bionic-glow-text {
+        fill: #8E9AB5;
+        fill-opacity: 0;
+        font-weight: 300;
+      }
+      .gb {
+        fill: #3DA9FC;
+        fill-opacity: 1;
+        font-weight: 700;
+      }
+      .code {
+        fill: #FF4FA3;
+        font-weight: 300;
+      }
+      .prompt {
+        fill: #8E9AB5;
+        fill-opacity: 0.45;
+        font-weight: 400;
+      }
+      .label {
+        font-family: 'Cascadia Mono', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace;
+        font-size: 14px;
+        font-weight: 600;
+        fill: #3DA9FC;
+        letter-spacing: 0.03em;
+      }
+      .badge-text {
+        font-family: 'Cascadia Mono', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace;
+        font-size: 13px;
+        font-weight: 500;
+        fill: #3DA9FC;
+        letter-spacing: 0.02em;
+      }
+    ]]></style>
+
+    <!-- Subtle blue glow for bionic bold letters -->
+    <filter id="bionic-glow" x="-4%" y="-60%" width="108%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" />
+    </filter>
+
+    <!-- Faint ambient blue glow around the After window -->
+    <filter id="after-window-glow" x="-6%" y="-25%" width="112%" height="150%">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+
+    <!-- Clip paths for clean top title-bar shading inside rounded windows -->
+    <clipPath id="clip-win-before">
+      <rect x="48" y="36" width="1104" height="228" rx="14" />
+    </clipPath>
+    <clipPath id="clip-win-after">
+      <rect x="48" y="296" width="1104" height="228" rx="14" />
+    </clipPath>
+
+    <!-- Subtle radial ambient gradient behind the After window -->
+    <radialGradient id="ambient-after" cx="50%" cy="74%" r="55%">
+      <stop offset="0%" stop-color="#3DA9FC" stop-opacity="0.09" />
+      <stop offset="65%" stop-color="#3DA9FC" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#3DA9FC" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="1200" height="560" rx="16" fill="#0B1020" />
+  <rect x="0" y="0" width="1200" height="560" rx="16" fill="url(#ambient-after)" />
+
+  <!-- ==================== TOP WINDOW: BEFORE ==================== -->
+  <g id="window-before">
+    <!-- Window body -->
+    <rect x="48" y="36" width="1104" height="228" rx="14" fill="#111833" stroke="#26305A" stroke-width="1.5" />
+
+    <!-- Subtle title-bar fill & divider -->
+    <g clip-path="url(#clip-win-before)">
+      <rect x="48" y="36" width="1104" height="44" fill="#FFFFFF" fill-opacity="0.025" />
+      <line x1="48" y1="80" x2="1152" y2="80" stroke="#26305A" stroke-width="1" stroke-opacity="0.85" />
+    </g>
+
+    <!-- Title-bar dots -->
+    <circle cx="74" cy="58" r="6" fill="#FF5F57" />
+    <circle cx="94" cy="58" r="6" fill="#FEBC2E" />
+    <circle cx="114" cy="58" r="6" fill="#28C840" />
+
+    <!-- Window label -->
+    <text x="140" y="63" class="label">Before</text>
+
+    <!-- Dim prompt on first line only -->
+    <text x="92" y="134" class="mono prompt">&gt;</text>
+
+    <!-- Plain text (three lines) -->
+    <text x="122" y="134" class="mono plain-text">Bionic reading bolds the first half of each word,</text>
+    <text x="122" y="178" class="mono plain-text">so your eyes glide along the line while Claude explains</text>
+    <text x="122" y="222" class="mono plain-text">what changed. Code like <tspan class="code">`npm test`</tspan> stays exactly as it is.</text>
+  </g>
+
+  <!-- Subtle connector chevron between Before and After -->
+  <path d="M 592 276 L 600 284 L 608 276" fill="none" stroke="#3DA9FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.45" />
+
+  <!-- ==================== BOTTOM WINDOW: AFTER ==================== -->
+  <g id="window-after">
+    <!-- Faint blue aura behind the After window -->
+    <rect x="48" y="296" width="1104" height="228" rx="14" fill="#3DA9FC" fill-opacity="0.09" stroke="#3DA9FC" stroke-width="3" stroke-opacity="0.35" filter="url(#after-window-glow)" />
+
+    <!-- Window body -->
+    <rect x="48" y="296" width="1104" height="228" rx="14" fill="#111833" stroke="#26305A" stroke-width="1.5" />
+    <!-- Subtle luminous border accent -->
+    <rect x="48" y="296" width="1104" height="228" rx="14" fill="none" stroke="#3DA9FC" stroke-width="1" stroke-opacity="0.32" />
+
+    <!-- Subtle title-bar fill & divider -->
+    <g clip-path="url(#clip-win-after)">
+      <rect x="48" y="296" width="1104" height="44" fill="#FFFFFF" fill-opacity="0.03" />
+      <line x1="48" y1="340" x2="1152" y2="340" stroke="#26305A" stroke-width="1" stroke-opacity="0.9" />
+    </g>
+
+    <!-- Title-bar dots -->
+    <circle cx="74" cy="318" r="6" fill="#FF5F57" />
+    <circle cx="94" cy="318" r="6" fill="#FEBC2E" />
+    <circle cx="114" cy="318" r="6" fill="#28C840" />
+
+    <!-- Window label: "After  bionic-reading" -->
+    <text x="140" y="323" class="label">After</text>
+    <rect x="196" y="306" width="140" height="24" rx="6" fill="#3DA9FC" fill-opacity="0.12" stroke="#3DA9FC" stroke-width="1" stroke-opacity="0.32" />
+    <text x="266" y="322" text-anchor="middle" class="badge-text">bionic-reading</text>
+
+    <!-- Dim prompt on first line only -->
+    <text x="92" y="394" class="mono prompt">&gt;</text>
+
+    <!-- Subtle blue glow layer for bold halves -->
+    <g opacity="0.58" aria-hidden="true">
+      <text x="122" y="394" class="mono bionic-glow-text" filter="url(#bionic-glow)"><tspan class="gb">Bio</tspan>nic <tspan class="gb">read</tspan>ing <tspan class="gb">bol</tspan>ds <tspan class="gb">th</tspan>e <tspan class="gb">fir</tspan>st <tspan class="gb">ha</tspan>lf <tspan class="gb">o</tspan>f <tspan class="gb">ea</tspan>ch <tspan class="gb">wo</tspan>rd,</text>
+      <text x="122" y="438" class="mono bionic-glow-text" filter="url(#bionic-glow)"><tspan class="gb">s</tspan>o <tspan class="gb">yo</tspan>ur <tspan class="gb">ey</tspan>es <tspan class="gb">gli</tspan>de <tspan class="gb">alo</tspan>ng <tspan class="gb">th</tspan>e <tspan class="gb">li</tspan>ne <tspan class="gb">whi</tspan>le <tspan class="gb">Cla</tspan>ude <tspan class="gb">expl</tspan>ains</text>
+      <text x="122" y="482" class="mono bionic-glow-text" filter="url(#bionic-glow)"><tspan class="gb">wh</tspan>at <tspan class="gb">chan</tspan>ged. <tspan class="gb">Co</tspan>de <tspan class="gb">li</tspan>ke `npm test` <tspan class="gb">sta</tspan>ys <tspan class="gb">exac</tspan>tly <tspan class="gb">a</tspan>s <tspan class="gb">i</tspan>t <tspan class="gb">i</tspan>s.</text>
+    </g>
+
+    <!-- Crisp bionic text foreground (three lines) -->
+    <text x="122" y="394" class="mono bionic-text"><tspan class="b">Bio</tspan>nic <tspan class="b">read</tspan>ing <tspan class="b">bol</tspan>ds <tspan class="b">th</tspan>e <tspan class="b">fir</tspan>st <tspan class="b">ha</tspan>lf <tspan class="b">o</tspan>f <tspan class="b">ea</tspan>ch <tspan class="b">wo</tspan>rd,</text>
+    <text x="122" y="438" class="mono bionic-text"><tspan class="b">s</tspan>o <tspan class="b">yo</tspan>ur <tspan class="b">ey</tspan>es <tspan class="b">gli</tspan>de <tspan class="b">alo</tspan>ng <tspan class="b">th</tspan>e <tspan class="b">li</tspan>ne <tspan class="b">whi</tspan>le <tspan class="b">Cla</tspan>ude <tspan class="b">expl</tspan>ains</text>
+    <text x="122" y="482" class="mono bionic-text"><tspan class="b">wh</tspan>at <tspan class="b">chan</tspan>ged. <tspan class="b">Co</tspan>de <tspan class="b">li</tspan>ke <tspan class="code">`npm test`</tspan> <tspan class="b">sta</tspan>ys <tspan class="b">exac</tspan>tly <tspan class="b">a</tspan>s <tspan class="b">i</tspan>t <tspan class="b">i</tspan>s.</text>
+  </g>
+</svg>
