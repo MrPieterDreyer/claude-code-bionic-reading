@@ -1,0 +1,5 @@
+{
+  "name": "claude-code-bionic-reading",
+  "owner": { "name": "MrPieterDreyer" },
+  "plugins": [{ "name": "bionic-reading", "source": "./" }]
+}
